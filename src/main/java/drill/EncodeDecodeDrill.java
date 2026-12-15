@@ -5,7 +5,6 @@ import java.util.List;
 
 public class EncodeDecodeDrill {
     public String encode(List<String> strs) {
-        // string = strs[i].length + "#" + strs[i]
         StringBuilder finalString = new StringBuilder();
         for (String word:strs){
             finalString.append(word.length()).append("#").append(word);
